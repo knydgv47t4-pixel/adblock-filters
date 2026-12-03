@@ -24,8 +24,6 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology - Block Controller CSS
 ||bstudio.synology.me^*/VideoStation/controller/ui/style.css
-! TEST - Verify Filter Update
-bstudio.synology.me##.main-toolbar .logo
 ||bstudio.synology.me^*/VideoStation/style.css
 
 ! ============================
