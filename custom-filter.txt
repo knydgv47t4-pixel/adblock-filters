@@ -22,8 +22,8 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology Video Station
 ! ============================
-bstudio.synology.me##.jw-controls-backdrop
-
+! Synology - Remove Backdrop Gradient
+bstudio.synology.me##.syno-vc-appwin .backdrop .gradient
 
 ! ============================
 ! 037-HDD
