@@ -27,3 +27,10 @@ tv.trueid.net##[class*="primarystyle__Container-"] { width: 100% !important; max
 tv.trueid.net##.video-js { width: 100% !important; max-width: 100% !important; }
 
 tv.trueid.net##.vjs-tech { object-fit: contain !important; }
+
+! Hide Google One Tap Sign-in
+tv.trueid.net###credential_picker_container
+tv.trueid.net###credential_picker_iframe
+tv.trueid.net###g_id_onload
+tv.trueid.net##iframe[src*="accounts.google.com/gsi/"]
+||accounts.google.com/gsi/client$script,domain=tv.trueid.net
