@@ -18,6 +18,7 @@ tv.trueid.net###credential_picker_iframe
 tv.trueid.net###g_id_onload
 tv.trueid.net##iframe[src*="accounts.google.com/gsi/"]
 tv.trueid.net##[data-testid="chatIcon-svg"]
+tv.trueid.net#$#body { opacity: 0.3 !important; }
 
 ! ============================
 ! Synology Video Station
