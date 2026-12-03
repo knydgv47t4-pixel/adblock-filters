@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
 ! Title: TrueID Clean TV
+! Version: 2.0
 
 tv.trueid.net##[data-testid="header-wrapper-div"]
-tv.trueid.net##[data-testid="liveChatAndScheduleMobileWrapper-div-LiveChatTabWrapper"]
-tv.trueid.net##[data-testid="liveChatAndScheduleMobileWrapper-div-scheduleLabel"]
-tv.trueid.net##[data-testid="epgTap-div-wrapper"]
-tv.trueid.net##.ad-component
-tv.trueid.net##[data-testid="Shelves-div-3MPnXKpGjKqQ"]
+tv.trueid.net##[class*="style__LiveChatAndScheduleMobileWrapper-"]
 tv.trueid.net##[data-testid="playerDetail-button-showDetail"]
+tv.trueid.net##.ad-component
+tv.trueid.net##[data-testid^="Shelves-div-"]
+tv.trueid.net##footer
