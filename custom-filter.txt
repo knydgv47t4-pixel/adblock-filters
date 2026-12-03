@@ -22,7 +22,6 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology Video Station
 ! ============================
-! Synology - Remove Backdrop Gradient
 bstudio.synology.me##.syno-vc-appwin .backdrop .gradient
 
 ! ============================
