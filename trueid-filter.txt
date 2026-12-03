@@ -21,14 +21,10 @@ tv.trueid.net##[data-testid^="Shelves-div-"]
 ! Footer
 tv.trueid.net##footer
 
-! Expand Player Container
-tv.trueid.net##[class*="pagestyle__PlayerBlock-"] { width: 100% !important; max-width: 100% !important; flex: 1 !important; }
-
-tv.trueid.net##[class*="style__PlayerWrapper-"] { width: 100% !important; max-width: 100% !important; }
-
-tv.trueid.net##[class*="style__PlayerBox-"] { width: 100% !important; max-width: 100% !important; }
-
-tv.trueid.net##.vjs-tech { object-fit: contain !important; }
+! Expand Player Layout
+tv.trueid.net#$#[class*="pagestyle__PlayerBlock-"] { width: 100% !important; max-width: 100% !important; flex: 1 !important; }
+tv.trueid.net#$#[class*="style__PlayerWrapper-"] { width: 100% !important; }
+tv.trueid.net#$#[class*="style__PlayerBox-"] { width: 100% !important; }
 
 ! Hide Google One Tap Sign-in
 tv.trueid.net###credential_picker_container
