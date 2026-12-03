@@ -23,8 +23,8 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! Synology Video Station
 ! ============================
 ! Synology - Block CSS Test
-|https://bstudio.synology.me:5001/webman/3rdparty/VideoStation/controller/ui/style.css
-|https://bstudio.synology.me:5001/webman/3rdparty/VideoStation/style.css
+|http://bstudio.synology.me:5000/webman/3rdparty/VideoStation/controller/ui/style.css
+|http://bstudio.synology.me:5000/webman/3rdparty/VideoStation/style.css
 
 ! ============================
 ! 037-HDD
