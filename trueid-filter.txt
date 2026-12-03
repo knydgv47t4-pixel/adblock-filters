@@ -21,10 +21,12 @@ tv.trueid.net##[data-testid^="Shelves-div-"]
 ! Footer
 tv.trueid.net##footer
 
-! Expand TV layout
-tv.trueid.net##[class*="primarystyle__Container-"] { width: 100% !important; max-width: 100% !important; }
+! Expand Player Container
+tv.trueid.net##[class*="pagestyle__PlayerBlock-"] { width: 100% !important; max-width: 100% !important; flex: 1 !important; }
 
-tv.trueid.net##.video-js { width: 100% !important; max-width: 100% !important; }
+tv.trueid.net##[class*="style__PlayerWrapper-"] { width: 100% !important; max-width: 100% !important; }
+
+tv.trueid.net##[class*="style__PlayerBox-"] { width: 100% !important; max-width: 100% !important; }
 
 tv.trueid.net##.vjs-tech { object-fit: contain !important; }
 
