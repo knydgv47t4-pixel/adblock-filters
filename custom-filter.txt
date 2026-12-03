@@ -23,7 +23,6 @@ tv.trueid.net#$#body { opacity: 0.3 !important; }
 ! ============================
 ! Synology Video Station
 ! ============================
-bstudio.synology.me##.syno-vc-win .gradient
 
 ! ============================
 ! 037-HDD
