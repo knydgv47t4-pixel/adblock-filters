@@ -22,9 +22,8 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology Video Station
 ! ============================
-bstudio.synology.me##.syno-vc-appwin .backdrop .gradient
-! TEST - Verify Filter Update
-bstudio.synology.me##.main-toolbar .logo
+! Synology - Block Video Controller CSS
+||bstudio.synology.me/webman/3rdparty/VideoStation/controller/ui/style.css$stylesheet
 
 ! ============================
 ! 037-HDD
