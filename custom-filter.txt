@@ -23,6 +23,7 @@ tv.trueid.net#$#body { opacity: 0.3 !important; }
 ! ============================
 ! Synology Video Station
 ! ============================
+@@||bstudio.synology.me^$document
 
 ! ============================
 ! 037-HDD
