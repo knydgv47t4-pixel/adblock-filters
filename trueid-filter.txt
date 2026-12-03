@@ -8,3 +8,4 @@ tv.trueid.net##[data-testid="playerDetail-button-showDetail"]
 tv.trueid.net##.ad-component
 tv.trueid.net##[data-testid^="Shelves-div-"]
 tv.trueid.net##footer
+tv.trueid.net##body { zoom: 65% !important; }
