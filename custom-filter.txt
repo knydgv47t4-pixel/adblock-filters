@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Title: B STUDIO Custom Adblock
+! Title: Custom Adblock
 ! Version: 3.0
 ! Description: Custom website cleanup and ad blocking
 
