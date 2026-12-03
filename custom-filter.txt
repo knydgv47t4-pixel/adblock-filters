@@ -22,6 +22,7 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology Video Station
 ! ============================
+bstudio.synology.me##.syno-vc-win .gradient
 
 ! ============================
 ! 037-HDD
