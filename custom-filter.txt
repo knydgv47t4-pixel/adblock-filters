@@ -22,18 +22,17 @@ tv.trueid.net##[data-testid="chatIcon-svg"]
 ! ============================
 ! Synology Video Station
 ! ============================
-|https://www.w3schools.com/w3css/4/w3.css
 
 ! ============================
-! 037-HDD
+! 037-HD
 ! ============================
-037-hdd.com###ads-index
-037-hdd.com###ads-sidebar
-037-hdd.com###ads-single
-037-hdd.com###ads-popup
-037-hdd.com###ads-sidebar-single-top
-037-hdd.com###ads-bottom-player
-037-hdd.com###ads-sidebar-single-bottom
+037-hdd.com,037hddmovie.net###ads-index
+037-hdd.com,037hddmovie.net###ads-sidebar
+037-hdd.com,037hddmovie.net###ads-single
+037-hdd.com,037hddmovie.net###ads-popup
+037-hdd.com,037hddmovie.net###ads-sidebar-single-top
+037-hdd.com,037hddmovie.net###ads-bottom-player
+037-hdd.com,037hddmovie.net###ads-sidebar-single-bottom
 
 ! ============================
 ! TikTok CDN
